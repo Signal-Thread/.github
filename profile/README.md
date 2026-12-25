@@ -1,8 +1,8 @@
-# Signal & Thread LLC  
+# Signal & Thread  
 *A digital architecture studio for games, tools, and creative ecosystems.*
 
 ## Overview
-Signal & Thread LLC is a multidisciplinary software and creative development company specializing in digital experiences that blend technical precision with atmospheric, narrative‑driven design. Operating as the parent organization for a diverse portfolio of applications, games, utilities, and creative projects, the company provides a unified structure for experimentation, publishing, and long‑term product evolution.
+Signal & Thread is a multidisciplinary software and creative development company specializing in digital experiences that blend technical precision with atmospheric, narrative‑driven design. Operating as the parent organization for a diverse portfolio of applications, games, utilities, and creative projects, the company provides a unified structure for experimentation, publishing, and long‑term product evolution.
 
 Signal & Thread serves as the backbone for all development efforts under the Demortes identity and the Lazy Load Studios publishing label.
 
@@ -38,7 +38,7 @@ Signal & Thread provides the structural foundation for:
 ## Portfolio Structure
 
 ### **Parent Company**
-- **Signal & Thread LLC** — Corporate umbrella, development hub, and IP owner.
+- **Signal & Thread** — Corporate umbrella, development hub, and IP owner.
 
 ### **Publishing Label**
 - **Lazy Load Studios** — Creative and game‑focused brand for public releases.
@@ -62,7 +62,7 @@ Projects evolve through continuous polishing, thematic alignment, and audience�
 ---
 
 ## Brand Positioning
-Signal & Thread LLC positions itself as a hybrid between:
+Signal & Thread positions itself as a hybrid between:
 - A boutique software studio  
 - An indie game workshop  
 - A creative R&D lab  
